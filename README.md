@@ -41,7 +41,7 @@ The dashboard contains three pages:
 2. **Night Profitability:** City-wise and hour-wise contribution margin analysis.
 3. **Experiment Intelligence:** Free-delivery experiment results and customer behaviour.
 
-**Live Dashboard:** [Add your Power BI dashboard link here]
+**Live Dashboard:** https://app.powerbi.com/view?r=eyJrIjoiMmY1NGQ2YWEtNTU2Ni00NTBhLTg5YTgtZmVlZmNjNmEzZmQ4IiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D
 
 ## 📁 Project Structure
 
